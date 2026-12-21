@@ -15,7 +15,7 @@
 - Supported platforms: mobile and web
 - Data retention: unlimited
 ## Load Estimation
-####creation post
+#### creation post
 RPS = 10,000,000 * 30 actions * 0,8 procent / 86,000 = 3K RPS for read
 RPS = 10,000,000 * 5 actions * 0,2 procent  / 86,000= 100 RPS for write
 
